@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Firebase private credentials
+mediqueue-service-account.json
+
+# Firebase private credentials
+mediqueue-service-account.json
+
+.env.local
+mediqueue-service-account.json
