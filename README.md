@@ -1,5 +1,7 @@
 # MediQueue — Hospital Appointment Scheduling System
 
+🔗 **Live Demo:** [https://mediqueue-kappa.vercel.app/](https://mediqueue-kappa.vercel.app/)
+
 A responsive, web-based hospital appointment scheduling application built with **Next.js, TypeScript, Firebase Authentication, and Cloud Firestore**. Patients can submit appointment requests, receive a unique token, and check their scheduled visit. Authorised hospital staff can review registrations, assign clinical priority, manage appointment status, and export records.
 
 > **Academic demonstration project.** Use dummy data for demonstrations. This project is not a certified clinical triage or hospital information system and should not be used to make medical decisions or process real patient health information without a security, privacy, and regulatory review.
@@ -74,7 +76,7 @@ npm install
 npm run dev
 ```
 
-Open <http://localhost:3000>.
+Open [http://localhost:3000](http://localhost:3000).
 
 Create a production build with:
 
